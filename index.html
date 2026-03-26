@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Antonio Fedele</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #0d1117; /* fondo oscuro */
+      color: #e6edf3; /* texto claro */
+    }
+
+    header {
+      background: linear-gradient(135deg, #1f6feb, #00b8a9); /* azul brillante + verde agua */
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      text-shadow: 0 0 10px rgba(255,255,255,0.6);
+    }
+
+    header p {
+      margin: 0.5rem 0 0;
+      font-size: 1.2rem;
+    }
+
+    nav {
+      background: #161b22;
+      display: flex;
+      justify-content: center;
+      padding: 0.5rem;
+      border-bottom: 2px solid #1f6feb;
+    }
+
+    nav a {
+      color: #e6edf3;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: bold;
+      transition: color 0.3s, text-shadow 0.3s;
+    }
+
+    nav a:hover {
+      color: #00b8a9;
+      text-shadow: 0 0 8px #00b8a9;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+
+    h2 {
+      border-bottom: 2px solid #1f6feb;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1rem;
+      color: #58a6ff;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #161b22;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+      padding: 1rem;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 16px rgba(31,111,235,0.6);
+    }
+
+    .card h3 {
+      color: #00b8a9;
+    }
+
+    .card a {
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .card a:hover {
+      color: #00b8a9;
+      text-shadow: 0 0 6px #00b8a9;
+    }
+
+    footer {
+      background: #161b22;
+      color: #e6edf3;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      border-top: 2px solid #1f6feb;
+    }
+
+    footer a {
+      color: #00b8a9;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-shadow: 0 0 6px #00b8a9;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Antonio Fedele</h1>
+    <p>Senior .NET Developer & Electronics Expert</p>
+  </header>
+
+  <nav>
+    <a href="#about">Sobre mí</a>
+    <a href="#projects">Proyectos</a>
+    <a href="#contact">Contacto</a>
+  </nav>
+
+  <section id="about">
+    <h2>Sobre mí</h2>
+    <p>Soy un desarrollador senior especializado en backend con .NET, integración hardware/software y arquitecturas escalables. Me apasiona crear soluciones modernas y eficientes, adaptadas a contextos reales.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Proyectos</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>API RESTful en ASP.NET Core</h3>
+        <p>Implementación de CRUD con documentación y middleware personalizado.</p>
+        <a href="https://github.com/afedele-devops/proyecto1" target="_blank">Ver en GitHub</a>
+      </div>
+      <div class="card">
+        <h3>Simulación Hardware/Software</h3>
+        <p>Proyecto de integración con microcontroladores y drivers en Linux.</p>
+        <a href="https://github.com/afedele-devops/proyecto2" target="_blank">Ver en GitHub</a>
+      </div>
+      <div class="card">
+        <h3>Portfolio Web</h3>
+        <p>Este mismo sitio, diseñado con HTML y CSS moderno.</p>
+        <a href="https://github.com/afedele-devops/portfolio" target="_blank">Ver en GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contacto</h2>
+    <p>Podés encontrarme en:</p>
+    <ul>
+      <li><a href="https://github.com/afedele-devops" target="_blank">GitHub</a></li>
+      <li><a href="mailto:antonio@example.com">antonio@example.com</a></li>
+      <li><a href="https://www.linkedin.com/in/tuusuario" target="_blank">LinkedIn</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Antonio Fedele | <a href="https://github.com/afedele-devops">GitHub</a></p>
+  </footer>
+</body>
+</html>
